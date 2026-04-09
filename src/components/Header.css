@@ -1,21 +1,26 @@
 .container-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
-    width: 1200px;
-    margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  width: 1200px;
+  margin: auto;
 }
 
+.logo-img {
+  width: 200px;
+  height: 60px;
+  margin-top: 8px;
+}
 
 .btn-premium {
-    background-color: #00A2F7;
-    color: white;
-    font-weight: bold;
-    width: 156px;
-    height: 40px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 5px;
+  background-color: #00a2f7;
+  color: white;
+  font-weight: bold;
+  width: 156px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
 }
